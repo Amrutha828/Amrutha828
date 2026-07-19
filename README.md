@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there! 🤗
 
-<!--
-**Amrutha828/Amrutha828** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Amrutha, Computer Science & Engineering Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I'm passionate about software development, problem-solving, and building technology that creates real-world impact. 
+I enjoy learning new technologies, solving coding challenges, and building projects that help me grow as a developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning Java, Data Structures & Algorithms, SQL, and Web Development.
+I'm working towards becoming a skilled software engineer by strengthening my problem-solving skills and building meaningful projects.
+
+Feel free to connect with me on LinkedIn:
+**www.linkedin.com/in/amrutha-s-166a32298**
+
+✨ Fun Fact: I enjoy turning ideas into both code and art.
+
+> *"Every expert was once a beginner who never stopped learning."*
