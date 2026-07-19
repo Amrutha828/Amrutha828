@@ -9,7 +9,7 @@ Currently learning Java, Data Structures & Algorithms, SQL, and Web Development.
 I'm working towards becoming a skilled software engineer by strengthening my problem-solving skills and building meaningful projects.
 
 Feel free to connect with me on LinkedIn:
-**www.linkedin.com/in/amrutha-s-166a32298**
+**https://www.linkedin.com/in/amrutha-saligrama**
 
 ✨ Fun Fact: I enjoy turning ideas into both code and art.
 
